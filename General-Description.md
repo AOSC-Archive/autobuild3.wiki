@@ -1,0 +1,14 @@
+# So, what is Autobuild?
+
+Autobuild (and in this case, autobuild3 means "autobuild for OS3") is the packaging and maintaining toolkit used by AOSC Core Team (good guys who builds AOSC OS, and AnthonOS + CentralPoint which derives from it). The basic concept of flow of autobuild3 is shown below:
+
+1. Packager writes configuration files (described in the "Configuration" page)
+2. Packager launches autobuild
+3. autobuild reads the configuration files, checks the environment and chooses the right way of building the software into packages
+4. autobuild automatically (of course) builds the software
+5. autobuild loads its QA library and checks if the package is good to be released officially
+6. autobuild builds the packages (by default, autobuild builds a dpkg package, but you can make it build a RPM copy of package, too)
+
+"I have to tell you that it's a great tool." --_Jeff Bai_
+
+(I was just kidding above)
