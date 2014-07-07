@@ -46,3 +46,6 @@ ABMK=-j? # make $ABMK, to save some time...
 
 (DO AS YOU WANT BUT READ THE SOURCE FIRST)
 ```
+
+# Next?
+Proceed to [The "patch" File](https://github.com/AOSC-Dev/autobuild3/wiki/The-%22patch%22-File).
