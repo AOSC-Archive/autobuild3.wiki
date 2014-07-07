@@ -9,6 +9,7 @@ ln -sv foo abdist/usr/lib/bar # Actions like linking libraries for compatibiliti
 
 mkdir -p abdist/usr/share/applications/
 cp -v src/tada.desktop abdist/usr/share/applications/ # Actions like missing files for installation.
+# It would be a better idea if you put it in your autobuild/override.
 ```
 
 # Next?
