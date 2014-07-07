@@ -1,0 +1,1 @@
+The "Pages" doesn't show the correct order of reading. So follow the "Next?" chapter in each page for direction.
