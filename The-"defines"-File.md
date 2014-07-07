@@ -5,7 +5,7 @@ Parts of this file goes to `DEBIAN/control`, so use the [Debian Policy Manual](h
 
 # Contents
 ```Bash
-ABTYPE= [ autobuild | cmake | scons | self | python | perl | unsupported #Reserved for errors ] 
+ABTYPE= [ autobuild | cmake | scons | self | python | perl] 
 # In normal condition, ABTYPE is autodetected correctly.
 
 PKGNAME=name # Usually we prefer the name of source tarball as package name
@@ -43,6 +43,9 @@ RPMEPOCH=? # Numbers only! $RPMEPOCH:$PKGVER
 # Put some extra commands below
 # For example...
 ABMK=-j? # make $ABMK, to save some time...
+# It's really recommended to export this in your shell rc.
+MTER=Foo Bar <foobar@foo.bar> # overrides the default value fetched from
+# /etc/maintainer
 
 (DO AS YOU WANT BUT READ THE SOURCE FIRST)
 ```
