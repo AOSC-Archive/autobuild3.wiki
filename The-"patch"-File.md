@@ -21,3 +21,6 @@ sed
 
 ## The "patch" File Only Runs Once
 After the patch file is successfully executed, and finished, autobuild writes a ".patch" file to the source root so when autobuild finds this file next time, the "autobuild/patch" file won't be run again. You may remove this file to run "autobuild/patch" file again (only when you know what you are doing!).
+
+# Next?
+Proceed to [The "build" File](https://github.com/AOSC-Dev/autobuild3/wiki/The-%22build%22-File)
