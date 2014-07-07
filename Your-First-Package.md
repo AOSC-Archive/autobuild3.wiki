@@ -112,4 +112,4 @@ You've got the basics of using Autobuild!
 # What Now?
 Extra pages are available, on advanced usage, troubleshooting and autobuild development.
 
-[COMING SOON]
+* [Second Practice: WGet](https://github.com/AOSC-Dev/autobuild3/wiki/Second-Practice:-WGet), build it yourself!
