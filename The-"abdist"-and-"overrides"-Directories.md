@@ -32,5 +32,5 @@ As...
 
 (Come on, you know how to make directories, don't you...)
 
-# Next
-[Hold on]
+# Next?
+Proceed to [The QA Libraries](https://github.com/AOSC-Dev/autobuild3/wiki/The-QA-Libraries).
