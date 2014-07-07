@@ -17,6 +17,7 @@ cp -ar autobuild/overrides/. abdist/
 ## The "abdist" Directory
 Don't touch it.
 
+If things goes wrong, try rm -r'ing abdist.
 ## The "overrides" Directory
 Simply put files in, with full paths. For example, if you want to put an extra configuration file "foo.conf" into "/etc/conf.d/" in your final package (so it will be installed to "/etc/conf.d" as "/etc/conf.d/foo.conf" when the package is installed), "foo.conf" should be put into 
 
