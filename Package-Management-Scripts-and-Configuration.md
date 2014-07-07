@@ -12,7 +12,6 @@ Sample script:
 ```Bash
 #!/bin/sh
 mkdir /var/lib/foo # Runtime directory for "foo" to work properly
-
 ```
 
 # autobuild/prerm
@@ -26,7 +25,6 @@ Sample script:
 ```Bash
 #!/bin/sh
 rm -rf /var/lib/foo # Remove runtime directory which is no longer needed
-
 ```
 
 # autobuild/conffiles
