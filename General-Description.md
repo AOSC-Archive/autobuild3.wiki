@@ -12,3 +12,6 @@ Autobuild (and in this case, autobuild3 means "autobuild for OS3") is the packag
 **"I have to tell you that it's a great tool."** --_Jeff Bai_
 
 (I was just kidding above)
+
+# Next?
+Proceed to [The "defines" File](https://github.com/AOSC-Dev/autobuild3/wiki/The-%22defines%22-File).
