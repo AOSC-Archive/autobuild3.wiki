@@ -59,6 +59,6 @@ alternative $file_to_be_provided $alternative_itself $priority # priority: 0-99
 ```
 
 # Next?
-Proceed to [Your First Package](https://github.com/AOSC-Dev/autobuild3/wiki/Package-Management-Scripts-and-Configuration).
+Proceed to [Your First Package](https://github.com/AOSC-Dev/autobuild3/wiki/Your-First-Package).
 
 **"Hmm... it's getting serious now."**
