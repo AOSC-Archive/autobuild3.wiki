@@ -59,3 +59,8 @@ Syntax:
 ```Bash
 alternative $file_to_be_provided $alternative_itself $priority # priority: 0-99
 ```
+
+# Next?
+Proceed to [Your First Package](https://github.com/AOSC-Dev/autobuild3/wiki/Package-Management-Scripts-and-Configuration).
+
+**"Hmm... it's getting serious now."**
