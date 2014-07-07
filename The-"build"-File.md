@@ -13,3 +13,6 @@ make install DESTDIR=`pwd`/abdist # Install. $DESTDIR is not defined by autobuil
 ```
 
 Again, here above is just a script without its "Magic" / "#!" / "Shebang" .
+
+# Next?
+Proceed to [The "beyond" File](https://github.com/AOSC-Dev/autobuild3/wiki/The-%22beyond%22-File).
