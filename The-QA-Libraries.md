@@ -13,3 +13,6 @@ This module is for checking if PKGSEC (Package Section) is available in standard
 * Libraries with ".so" extension should have mode 755 in order to make sure that autobuild takes care of dependencies correctly (but some extension libraries should not have 755).
 * Manpages are not compressed.
 * ...
+
+# Next?
+Proceed to [Package Management Scripts and Configuration](https://github.com/AOSC-Dev/autobuild3/wiki/Package-Management-Scripts-and-Configuration).
