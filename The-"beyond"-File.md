@@ -12,4 +12,4 @@ cp -v src/tada.desktop abdist/usr/share/applications/ # Actions like missing fil
 ```
 
 # Next?
-I need dinner... back later.
+Proceed to [The "abdist" and "overrides" Directories](https://github.com/AOSC-Dev/autobuild3/wiki/The-%22abdist%22-and-%22overrides%22-Directories).
