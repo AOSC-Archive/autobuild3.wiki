@@ -9,6 +9,10 @@ Autobuild (and in this case, autobuild3 means "autobuild for OS3") is the packag
 5. autobuild loads its QA library and checks if the package is good to be released officially
 6. autobuild builds the packages (by default, autobuild builds a dpkg package, but you can make it build a RPM copy of package, too)
 
+The "real" flow:
+
+autobuild/defines -> autobuild/patch -> autobuild/build (if exists) -> Build -> autobuild/beyond -> Voila
+
 **"I have to tell you that it's a great tool."** --_Jeff Bai_
 
 (I was just kidding above)
