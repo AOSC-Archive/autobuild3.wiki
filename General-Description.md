@@ -2,7 +2,7 @@
 
 Autobuild (and in this case, autobuild3 means "autobuild for OS3") is the packaging and maintaining toolkit used by AOSC Core Team (good guys who builds AOSC OS, and AnthonOS + CentralPoint which derives from it). The basic concept of flow of autobuild3 is shown below:
 
-1. Packager writes configuration files (described in the "Configuration" page)
+1. Packager writes configuration files (described in various pages, just read from the first page to the last)
 2. Packager launches autobuild
 3. autobuild reads the configuration files, checks the environment and chooses the right way of building the software into packages
 4. autobuild automatically (of course) builds the software
