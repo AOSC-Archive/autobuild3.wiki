@@ -10,7 +10,7 @@ http://mirrors.ustc.edu.cn/gnu/wget/wget-1.15.tar.xz
 ```
 * It depends on **openssl, glibc, libidn, and util-linux**.
 * It's a network utility to retrieve files from the Internet.
-* We need to pass the following parameters to "./configure".
+* We need to pass the following parameters to "./configure": **--enable-nls, --with-ssl=openssl**.
 
 # How Did I Do?
 You may check the configuration from the official developement repository:
