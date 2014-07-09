@@ -1,5 +1,7 @@
+# What Is It
 The "usergroup" file can deal with useradd&groupadd automatically and portably.
 
+# How It Works
 Two instruction can be used: user and group.
 
 The grammar of user is: 
