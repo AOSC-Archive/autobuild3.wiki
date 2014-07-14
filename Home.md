@@ -6,5 +6,5 @@ GitHub default, proceed to [Intro](https://github.com/AOSC-Dev/autobuild3/wiki/G
 
 - [[Hacking]]
   - [[Use the source, Luke|Hacking/UTSL]]
-  - [[Directory Structure|Hacking/Directory Structure]]
-  - [[Functions|Hacking/Functions]]
+    - [[Directory Structure|Hacking/UTSL#Directory_Structure]]
+    - [[Functions|Hacking/UTSL#Functions]]
