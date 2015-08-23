@@ -11,7 +11,9 @@ ABTYPE= [ autobuild | cmake | scons | self | python | perl]
 PKGNAME=name # Usually we prefer the name of source tarball as package name
              # For example, kde-workspace-4.97.0.tar.xz, thus, PKGNAME would be kde-workspace
 
-PKGVER=x.y.z{,{-,+}foo} 
+PKGVER=x.y.z{,{-,+}foo} # An example $PKGVER description. You should refer to the upstream for
+                        # a canonical version, say, if tcllib has version 1.17, please do not
+                        # write 1.17.0 at this time.
 
 PKGSEC=section # For sections available read Debian Policy Manual or $srcroot/sets/section,
                # Only correct package section will pass the QA check!
