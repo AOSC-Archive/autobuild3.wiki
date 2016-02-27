@@ -1,10 +1,3 @@
-Welcome to the autobuild3 wiki!
+# Documentations moved
 
-GitHub default, proceed to [Intro](https://github.com/AOSC-Dev/autobuild3/wiki/General-Description) .
-
-**"Have fun."** --_Jeff Bai_
-
-- [[Hacking]]
-  - [[Use the source, Luke|Hacking/UTSL]]
-    - [[Directory Structure|Hacking/UTSL#Directory_Structure]]
-    - [[Functions|Hacking/UTSL#Functions]]
+Autobuild3 documentations are available [here](https://github.com/AOSC-Dev/aosc-os-abbs/wiki/Autobuild3).
