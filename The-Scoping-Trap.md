@@ -6,7 +6,7 @@ In autobuild many loadings are done with functions:
 
 And when you use `declare`, many things are held into the local scopes of the functions, e.g.:
 
-```sh
+```bash
 .(){ command . "$@"; }
 . /dev/fd/42 42<<'EOF'
 declare -A foo
@@ -20,7 +20,7 @@ The solution? Use `declare -g`. This messes up with the very-top-level scope, bu
 
 If you really hate mess-ups, go for evals. We are trying hard to figure out a good varname for this specific purpose.
 
-```sh
+```bash
 .(){ command . "$@"; }
 . /dev/fd/42 42<<'EOF'
 to_eval='declare -A foo
