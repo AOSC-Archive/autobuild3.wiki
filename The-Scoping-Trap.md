@@ -18,4 +18,4 @@ declare -p foo # missing
 
 The solution? Use `declare -g`. This messes up with the very-top-level scope, but it's better than none.
 
-If you really hate mess-ups, go for evals. We are trying hard to figure out a good FD number for this specific purpose.
+If you really hate mess-ups, go for evals. We are trying hard to figure out a good varname for this specific purpose.
