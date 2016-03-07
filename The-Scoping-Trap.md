@@ -1,0 +1,19 @@
+In autobuild many loadings are done with functions:
+
+* `abrequire` is a function
+* `abloadlib` is a function
+* Even `.` is a function (silly, right?)
+
+And when you use `declare`, many things are held into the local scopes of the functions, e.g.:
+
+```sh
+.(){ command . "$@"; }
+. /dev/fd/42 42<<'EOF'
+declare -A foo
+foo[bar]=buz
+declare -p foo # good
+EOF
+declare -p foo # missing
+```
+
+The solution? Use `declare -g`, or use some `declare -p` with `eval`. This messes up with the very-top-level scope, but it's better than none.
